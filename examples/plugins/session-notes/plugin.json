@@ -1,0 +1,15 @@
+{
+  "id": "session-notes",
+  "name": "Session Notes",
+  "version": "1.0.0",
+  "description": "A notepad that lives inside MixBridge and follows your Pro Tools session: revision notes, client feedback, printed-stem checklists — saved per session, right where you bounce.",
+  "author": "Braz Sound",
+  "repository": "https://github.com/brazsound/mixbridge-releases",
+  "license": "MIT",
+  "minAppVersion": "0.7.0",
+  "permissions": [
+    "events",
+    "ui:panels",
+    "ui:menus"
+  ]
+}

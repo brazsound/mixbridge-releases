@@ -1,0 +1,30 @@
+{
+  "id": "stem-pack-templates",
+  "name": "Stem Pack Templates",
+  "version": "1.0.0",
+  "description": "Auto-fills an empty queue with your standard stem pack the moment a session opens — set up 'Mix, Instrumental, Acapella, TV Mix' once, never type it again.",
+  "author": "Braz Sound",
+  "repository": "https://github.com/brazsound/mixbridge-releases",
+  "license": "MIT",
+  "minAppVersion": "0.7.0",
+  "permissions": [
+    "events",
+    "queue:read",
+    "queue:write"
+  ],
+  "settings": [
+    {
+      "key": "template",
+      "label": "Stem pack",
+      "type": "string",
+      "placeholder": "Mix, Instrumental, Acapella, TV Mix",
+      "description": "Comma-separated bounce names added to every empty queue."
+    },
+    {
+      "key": "autoFill",
+      "label": "Fill automatically on session open",
+      "type": "boolean",
+      "description": "When off, nothing happens — turn on when your template is ready."
+    }
+  ]
+}

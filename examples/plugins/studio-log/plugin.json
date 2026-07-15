@@ -1,0 +1,21 @@
+{
+  "id": "studio-log",
+  "name": "Studio Log",
+  "version": "1.0.0",
+  "description": "Your bounce diary: counts per day and per session, streaks, personal records, and milestone celebrations. See what a year of mixing actually looks like.",
+  "author": "Braz Sound",
+  "repository": "https://github.com/brazsound/mixbridge-releases",
+  "license": "MIT",
+  "minAppVersion": "0.7.0",
+  "permissions": [
+    "events"
+  ],
+  "settings": [
+    {
+      "key": "celebrations",
+      "label": "Milestone notifications",
+      "type": "boolean",
+      "description": "Small toast at 10, 50, 100, 500… total bounces and on new daily records."
+    }
+  ]
+}

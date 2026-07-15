@@ -1,0 +1,29 @@
+{
+  "name": "@mixbridge/plugin-api",
+  "version": "0.4.0",
+  "description": "Type definitions for building MixBridge extensions",
+  "types": "index.d.ts",
+  "files": [
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "author": "Braz Sound",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brazsound/mixbridge-releases",
+    "directory": "plugin-api"
+  },
+  "keywords": [
+    "mixbridge",
+    "pro-tools",
+    "plugin",
+    "extension",
+    "audio"
+  ],
+  "homepage": "https://mixbridge.studio/extensions",
+  "bugs": {
+    "url": "https://github.com/brazsound/mixbridge-releases/issues"
+  }
+}

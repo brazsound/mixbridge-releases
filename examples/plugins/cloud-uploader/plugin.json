@@ -1,0 +1,51 @@
+{
+  "id": "cloud-uploader",
+  "name": "Cloud Uploader",
+  "version": "1.0.0",
+  "description": "Auto-uploads finished bounces to Dropbox, Box, or Samply the moment a run completes. Your client link is ready before you've taken your headphones off.",
+  "author": "Braz Sound",
+  "repository": "https://github.com/brazsound/mixbridge-releases",
+  "license": "MIT",
+  "minAppVersion": "0.7.0",
+  "permissions": [
+    "events",
+    "files:read",
+    "network"
+  ],
+  "allowedDomains": [
+    "content.dropboxapi.com",
+    "api.dropboxapi.com",
+    "upload.box.com",
+    "api.box.com",
+    "samply.app",
+    "storage.googleapis.com"
+  ],
+  "settings": [
+    {
+      "key": "provider",
+      "label": "Provider",
+      "type": "string",
+      "placeholder": "dropbox, box, or samply",
+      "description": "Where finished bounces go."
+    },
+    {
+      "key": "accessToken",
+      "label": "Access token",
+      "type": "password",
+      "description": "Dropbox: app token with files.content.write · Box: developer token · Samply: API token."
+    },
+    {
+      "key": "destination",
+      "label": "Destination",
+      "type": "string",
+      "placeholder": "/MixBridge  ·  Box folder id  ·  Samply project id",
+      "description": "Dropbox folder path, Box folder id (0 = root), or Samply project id."
+    },
+    {
+      "key": "mp3Only",
+      "label": "Upload MP3s only",
+      "type": "boolean",
+      "description": "Skip WAV/AIFF masters and upload just the MP3 copies (fast, and always under the 64 MB limit)."
+    }
+  ]
+}

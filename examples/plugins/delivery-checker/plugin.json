@@ -1,0 +1,28 @@
+{
+  "id": "delivery-checker",
+  "name": "Delivery Checker",
+  "version": "1.0.0",
+  "description": "Validates your queue against a delivery spec the moment a run starts: required stems present, no duplicate names. Catch a missing Instrumental before the batch, not after.",
+  "author": "Braz Sound",
+  "repository": "https://github.com/brazsound/mixbridge-releases",
+  "license": "MIT",
+  "minAppVersion": "0.7.0",
+  "permissions": [
+    "events",
+    "queue:read"
+  ],
+  "settings": [
+    {
+      "key": "requiredStems",
+      "label": "Required stems",
+      "type": "string",
+      "placeholder": "Mix, Instrumental, Acapella, TV Mix",
+      "description": "Comma-separated names that must appear in the queue (case-insensitive, partial match)."
+    },
+    {
+      "key": "warnOnDuplicates",
+      "label": "Warn on duplicate names",
+      "type": "boolean"
+    }
+  ]
+}

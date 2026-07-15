@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-07-14",
+  "extensions": [
+    {
+      "id": "cloud-uploader",
+      "name": "Cloud Uploader",
+      "version": "1.0.0",
+      "description": "Auto-uploads finished bounces to Dropbox, Box, or Samply the moment a run completes. Your client link is ready before you've taken your headphones off.",
+      "author": "Braz Sound",
+      "repository": "https://github.com/brazsound/mixbridge-releases",
+      "license": "MIT",
+      "minAppVersion": "0.7.0",
+      "permissions": [
+        "events",
+        "files:read",
+        "network"
+      ],
+      "allowedDomains": [
+        "content.dropboxapi.com",
+        "api.dropboxapi.com",
+        "upload.box.com",
+        "api.box.com",
+        "samply.app",
+        "storage.googleapis.com"
+      ],
+      "files": {
+        "manifest": "https://raw.githubusercontent.com/brazsound/mixbridge-releases/main/examples/plugins/cloud-uploader/plugin.json",
+        "main": "https://raw.githubusercontent.com/brazsound/mixbridge-releases/main/examples/plugins/cloud-uploader/main.js"
+      }
+    },
+    {
+      "id": "delivery-checker",
+      "name": "Delivery Checker",
+      "version": "1.0.0",
+      "description": "Validates your queue against a delivery spec the moment a run starts: required stems present, no duplicate names. Catch a missing Instrumental before the batch, not after.",
+      "author": "Braz Sound",
+      "repository": "https://github.com/brazsound/mixbridge-releases",
+      "license": "MIT",
+      "minAppVersion": "0.7.0",
+      "permissions": [
+        "events",
+        "queue:read"
+      ],
+      "files": {
+        "manifest": "https://raw.githubusercontent.com/brazsound/mixbridge-releases/main/examples/plugins/delivery-checker/plugin.json",
+        "main": "https://raw.githubusercontent.com/brazsound/mixbridge-releases/main/examples/plugins/delivery-checker/main.js"
+      }
+    },
+    {
+      "id": "hello-mixbridge",
+      "name": "Hello MixBridge",
+      "version": "1.0.0",
+      "description": "Example extension: greets you, counts your bounces, and celebrates finished runs.",
+      "author": "Braz Sound",
+      "repository": "https://github.com/brazsound/mixbridge-releases",
+      "license": "MIT",
+      "minAppVersion": "0.7.0",
+      "permissions": [
+        "events",
+        "queue:read"
+      ],
+      "files": {
+        "manifest": "https://raw.githubusercontent.com/brazsound/mixbridge-releases/main/examples/plugins/hello-mixbridge/plugin.json",
+        "main": "https://raw.githubusercontent.com/brazsound/mixbridge-releases/main/examples/plugins/hello-mixbridge/main.js"
+      }
+    },
+    {
+      "id": "session-notes",
+      "name": "Session Notes",
+      "version": "1.0.0",
+      "description": "A notepad that lives inside MixBridge and follows your Pro Tools session: revision notes, client feedback, printed-stem checklists — saved per session, right where you bounce.",
+      "author": "Braz Sound",
+      "repository": "https://github.com/brazsound/mixbridge-releases",
+      "license": "MIT",
+      "minAppVersion": "0.7.0",
+      "permissions": [
+        "events",
+        "ui:panels",
+        "ui:menus"
+      ],
+      "files": {
+        "manifest": "https://raw.githubusercontent.com/brazsound/mixbridge-releases/main/examples/plugins/session-notes/plugin.json",
+        "main": "https://raw.githubusercontent.com/brazsound/mixbridge-releases/main/examples/plugins/session-notes/main.js"
+      }
+    },
+    {
+      "id": "stem-pack-templates",
+      "name": "Stem Pack Templates",
+      "version": "1.0.0",
+      "description": "Auto-fills an empty queue with your standard stem pack the moment a session opens — set up 'Mix, Instrumental, Acapella, TV Mix' once, never type it again.",
+      "author": "Braz Sound",
+      "repository": "https://github.com/brazsound/mixbridge-releases",
+      "license": "MIT",
+      "minAppVersion": "0.7.0",
+      "permissions": [
+        "events",
+        "queue:read",
+        "queue:write"
+      ],
+      "files": {
+        "manifest": "https://raw.githubusercontent.com/brazsound/mixbridge-releases/main/examples/plugins/stem-pack-templates/plugin.json",
+        "main": "https://raw.githubusercontent.com/brazsound/mixbridge-releases/main/examples/plugins/stem-pack-templates/main.js"
+      }
+    },
+    {
+      "id": "studio-log",
+      "name": "Studio Log",
+      "version": "1.0.0",
+      "description": "Your bounce diary: counts per day and per session, streaks, personal records, and milestone celebrations. See what a year of mixing actually looks like.",
+      "author": "Braz Sound",
+      "repository": "https://github.com/brazsound/mixbridge-releases",
+      "license": "MIT",
+      "minAppVersion": "0.7.0",
+      "permissions": [
+        "events"
+      ],
+      "files": {
+        "manifest": "https://raw.githubusercontent.com/brazsound/mixbridge-releases/main/examples/plugins/studio-log/plugin.json",
+        "main": "https://raw.githubusercontent.com/brazsound/mixbridge-releases/main/examples/plugins/studio-log/main.js"
+      }
+    },
+    {
+      "id": "webhook-notifier",
+      "name": "Webhook Notifier",
+      "version": "1.0.0",
+      "description": "Posts to a Slack or Discord webhook when runs finish or bounces fail — get pinged on your phone the moment your stems are done.",
+      "author": "Braz Sound",
+      "repository": "https://github.com/brazsound/mixbridge-releases",
+      "license": "MIT",
+      "minAppVersion": "0.7.0",
+      "permissions": [
+        "events",
+        "network"
+      ],
+      "allowedDomains": [
+        "hooks.slack.com",
+        "discord.com",
+        "discordapp.com"
+      ],
+      "files": {
+        "manifest": "https://raw.githubusercontent.com/brazsound/mixbridge-releases/main/examples/plugins/webhook-notifier/plugin.json",
+        "main": "https://raw.githubusercontent.com/brazsound/mixbridge-releases/main/examples/plugins/webhook-notifier/main.js"
+      }
+    }
+  ]
+}

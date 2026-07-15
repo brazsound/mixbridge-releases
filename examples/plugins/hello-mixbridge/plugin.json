@@ -1,0 +1,14 @@
+{
+  "id": "hello-mixbridge",
+  "name": "Hello MixBridge",
+  "version": "1.0.0",
+  "description": "Example extension: greets you, counts your bounces, and celebrates finished runs.",
+  "author": "Braz Sound",
+  "repository": "https://github.com/brazsound/mixbridge-releases",
+  "license": "MIT",
+  "minAppVersion": "0.7.0",
+  "permissions": [
+    "events",
+    "queue:read"
+  ]
+}
